@@ -37,6 +37,11 @@ or using ssh
 ```
 git clone git@github.com:aicenter/agentpolis-demo.git
 ```
+Now we need to install python's requirements.
+
+```
+pip install -r requirements.txt
+```
 
 Finally, we set-up the Python virtual environment.
 
