@@ -1,8 +1,10 @@
-### Prerequisities
-We will work with [pip](https://pypi.python.org/pypi/pip), [wget](https://www.gnu.org/software/wget/), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
+#  Prerequisities
+This source doce in this repository is written in Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [wget](https://www.gnu.org/software/wget/), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
 On Ubuntu Linux, those can be installed through e.g. through package manager:
 
     sudo apt-get install maven python-pip python-virtualenv
+
+#  Getting started
 
 ### Downloading source code
 
