@@ -1,6 +1,6 @@
-#  Prerequisities
-This source doce in this repository is written in Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [wget](https://www.gnu.org/software/wget/), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
-On Ubuntu Linux, those can be installed through e.g. through package manager:
+#  Prerequisites
+The source code in this repository is written in combination of Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [wget](https://www.gnu.org/software/wget/), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
+On Ubuntu Linux, those can be installed through, e.g., through the package manager:
 
     sudo apt-get install maven python-pip python-virtualenv
 
