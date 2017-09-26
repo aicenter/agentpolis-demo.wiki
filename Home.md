@@ -56,5 +56,5 @@ Finally, we prepared a simple urban traffic scenario that will be executed in th
 
 A single simulation run can be executed using Maven as 
      
-      mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.agentpolis.demo.OnDemandVehiclesSimulation"
+      mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.apdemo.OnDemandVehiclesSimulation"
  
