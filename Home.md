@@ -69,10 +69,10 @@ A visualization window will pop-up. You will see a map of Valencia with a number
 When the visualization window appears, you can control the visualization and the progress of simulation as follows:
 
 * Move the viewport: Drag with right mouse button pressed
-* Zoom in/out: Rotate Mouse Wheel
+* Zoom in/out: Rotate mouse wheel
 * Pause/unpause simulation: Press SPACE
-* Speed-up simulation: Press +
-* Slow-down simulation: Press -
-* Simulate in real-time: *
-* Simulate as fast as possible: Ctrl+*
-* Show/hide roadmap: h
+* Speed-up simulation: Press "+"
+* Slow-down simulation: Press "-"
+* Simulate in real-time: Press "*"
+* Simulate as fast as possible: Press Ctrl+"*"
+* Show/hide roadmap: Press "h"
