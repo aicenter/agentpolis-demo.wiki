@@ -21,11 +21,9 @@ The source code will be in directory called `agentpolis-demo`. The subsequent co
 ### Preparing python virtual environment
 
 Virtualenv is a tool that allows to create Python environments that are isolated from the rest of the system. 
-We will need to install several third party libraries, it is a good idea to do it in an isolated environment to avoid possible incompatibilities with the packages already installed in the system. To create a new virtual environment, whose configuration will be stored in ademo_virtenv directory run:   
+We will need to install several third party libraries, it is a good idea to do it in an isolated environment to avoid possible incompatibilities with the packages already installed in the system. To create a new virtual environment, whose configuration will be stored in ademo_virtenv directory, run:   
 
-    virtualenv --python path/to/python2.7/interpreter --no-site-packages ademo_virtenv 
-
-where `path/to/python2.7/interpreter` should be substituted with path to python 2.7 interpreter.
+    virtualenv -p python2.7 --no-site-packages ademo_virtenv 
 
 To activate the newly created virtual environment, run: 
 
