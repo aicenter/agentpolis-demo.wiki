@@ -2,7 +2,9 @@
 The source code in this repository is written in combination of Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [wget](https://www.gnu.org/software/wget/), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
 On Ubuntu Linux, those can be installed through, e.g., through the package manager:
 
-    sudo apt-get install maven python-pip python-virtualenv
+    sudo apt-get install default-jdk python maven python-pip python-virtualenv 
+
+On Ubuntu 14.04, Java 8 is not in standard software repository and must be installed separately.
 
 #  Getting started
 
@@ -46,6 +48,7 @@ The compressed OSM data will be in `map.osm.bz2` file. We will need to decompres
 After the process of decompressing has finished, the OSM data will be in file `map.osm`.
 
 ### Processing OSM data
+
 Next, we will need to process the OSM data to obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will use OSM data from `map.osm` file and generates geoJSON input files in `data` directory:
 
       python process_map.py map.osm data
