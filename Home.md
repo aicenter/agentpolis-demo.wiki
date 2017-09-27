@@ -23,6 +23,8 @@ We will need to install several third party libraries, it is a good idea to do i
 
     virtualenv --python path/to/python2.7/interpreter --no-site-packages ademo_virtenv 
 
+where `path/to/python2.7/interpreter` should be substituted with path to python 2.7 interpreter.
+
 To activate the newly created virtual environment, run: 
 
     source ademo_virtenv/bin/activate
@@ -44,15 +46,15 @@ The compressed OSM data will be in `map.osm.bz2` file. We will need to decompres
 After the process of decompressing has finished, the OSM data will be in file `map.osm`.
 
 ### Processing OSM data
-Next, we will need to process the OSM data to obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to obtain the geoJSON input files for AgentPolis from OSM data file are implemented in in `process_map.py` script. The following command will use OSM data from `map.osm` file and generates geoJSON input files in `data` directory:
+Next, we will need to process the OSM data to obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will use OSM data from `map.osm` file and generates geoJSON input files in `data` directory:
 
       python process_map.py map.osm data
 
 ### Running simulation
 
-Finally, we prepared a simple urban traffic scenario that will be executed in the given road network. The scenario is implemented in Java and can be compileed through Maven:
+Finally, we prepared a simple urban traffic scenario that will be executed in the given road network. The scenario is implemented in Java and can be compiled through Maven:
 
-      mvn compile
+      mvn clean compile -U
 
 A single simulation run can be executed using Maven as 
      
