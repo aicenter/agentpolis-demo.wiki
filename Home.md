@@ -59,7 +59,7 @@ Finally, we prepared a simple urban traffic scenario that will be executed in th
 
 A single simulation run can be executed using Maven as 
      
-      mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.apdemo.OnDemandVehiclesSimulation"
+      mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.apdemo.DemoSimulation"
 
 A visualization window will pop-up. You will see a map of Valencia with a number of vehicles driving between randomly generated points.
 
