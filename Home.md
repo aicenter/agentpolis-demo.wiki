@@ -12,7 +12,7 @@ On Ubuntu 14.04, Java 8 is not in standard software repository and must be insta
 
 Clone this contents of this repository to your local machine: 
 
-    git clone git@github.com:aicenter/agentpolis-demo.git
+    git clone https://github.com/aicenter/agentpolis-demo.git
 
 The source code will be in directory called `agentpolis-demo`. The subsequent commands must be executed in this directory. We will change the working directory:
 
