@@ -4,13 +4,13 @@ On Ubuntu 16.04, those can be installed, e.g., through the package manager as  f
 
     sudo apt-get install default-jdk python maven python-pip python-virtualenv 
 
-On Ubuntu 14.04, Java 8 is not in standard software repository and must be installed separately.
+Note: On Ubuntu 14.04, Java 8 is not in standard software repository and must be installed separately.
 
 #  Getting started
 
 ### Downloading source code
 
-Clone this contents of this repository to your local machine: 
+Clone the contents of this repository to your local machine: 
 
     git clone https://github.com/aicenter/agentpolis-demo.git
 
