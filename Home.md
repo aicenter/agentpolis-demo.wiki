@@ -35,7 +35,7 @@ Now install all the dependencies required in the virtual environment using pip:
 
 ### Downloading OSM map data
 
-To prepare a transport simulation of some specific urban area, we first need to download OSM data for that area. One way to obtain such data is to use one of 200 ready-made [Metro Extracts](https://mapzen.com/data/metro-extracts/) offered by [Mapzen](https://mapzen.com/). One of the smallest is the extract of Valencia, Spain. The OSM data for Valencia can be downloaded in bz2-compressed OSM XML format, e.g., using wget as follows:        
+To prepare a transport simulation of some specific urban area, we first need to download OSM data for that area. One way to obtain such data is to use one of ready-made [BBB Extracts](https://download.bbbike.org/osm/bbbike/) offered by [bbbike.org](https://mapzen.com/). One of the smallest is the extract of Valencia, Spain. The OSM data for Valencia can be downloaded in bz2-compressed OSM XML format, e.g., using wget as follows:        
 
     wget https://s3.amazonaws.com/metro-extracts.mapzen.com/valencia_spain.osm.bz2 -O map.osm.bz2
 
