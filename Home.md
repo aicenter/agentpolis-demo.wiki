@@ -35,21 +35,15 @@ Now install all the dependencies required in the virtual environment using pip:
 
 ### Downloading OSM map data
 
-To prepare a transport simulation of some specific urban area, we first need to download OSM data for that area. One way to obtain such data is to use one of ready-made [BBB Extracts](https://download.bbbike.org/osm/bbbike/) offered by [bbbike.org](https://mapzen.com/). One of the smallest is the extract of Valencia, Spain. The OSM data for Valencia can be downloaded in bz2-compressed OSM XML format, e.g., using wget as follows:        
+To prepare a transport simulation of some specific urban area, we first need to download OSM data for that area. That can be done by selecting the required area on [OpenStreetMap](https://www.openstreetmap.org/export), then downloading the data using the Overpass API. 
 
-    wget https://s3.amazonaws.com/metro-extracts.mapzen.com/valencia_spain.osm.bz2 -O map.osm.bz2
-
-The compressed OSM data will be in `map.osm.bz2` file. We will need to decompress the file to get raw XML data, e.g., as follows:
-
-    bzip2 -d map.osm.bz2
-
-After the process of decompressing has finished, the OSM data will be in file `map.osm`.
+The OSM data will be in file `map`.
 
 ### Processing OSM data
 
-Next, we will need to process the OSM data to obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will use OSM data from `map.osm` file and generates geoJSON input files in `data` directory:
+Next, we will need to process the OSM data to obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will use OSM data from `map` file and generates geoJSON input files in `data` directory:
 
-      python process_map.py map.osm data
+      python process_map.py map data
 
 ### Running simulation
 
