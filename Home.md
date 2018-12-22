@@ -18,7 +18,7 @@ The source code will be in directory called `agentpolis-demo`. The subsequent co
 
     cd agentpolis-demo
 
-### Preparing python virtual environment
+### Preparing python virtual environment(optional)
 
 Virtualenv is a tool that allows to create Python environments that are isolated from the rest of the system. 
 We will need to install several third party libraries, it is a good idea to do it in an isolated environment to avoid possible incompatibilities with the packages already installed in the system. To create a new virtual environment, whose configuration will be stored in ademo_virtenv directory, run:   
@@ -29,15 +29,19 @@ To activate the newly created virtual environment, run:
 
     source ademo_virtenv/bin/activate
 
-Now install all the dependencies required in the virtual environment using pip: 
+
+### Installing requirements 
+
+install all the dependencies required using pip: 
 
     pip install -r requirements.txt 
 
-### Downloading OSM map data
+    pip install tqdm gpx_lite numpy shapely scipy overpass
 
-To prepare a transport simulation of some specific urban area, we first need to download OSM data for that area. That can be done by selecting the required area on [OpenStreetMap](https://www.openstreetmap.org/export), then downloading the data using the Overpass API. 
-
-The OSM data will be in file `map`.
+On most Windows computeres NumPy and SciPy packages cannot be installed via pip. Instead, download their wheel packages for your python version and 32/64 bit Windows into your current directory. For example, for python 3.7 runned on Windows 64bit, select numpy‑1.16.0rc1+mkl‑cp37‑cp37m‑win_amd64.whl. You can download wheels here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy 
+After downloading install them via pip: 
+    
+    pip install (file name of wheels)
 
 ### Processing OSM data
 
@@ -55,9 +59,9 @@ A single simulation run can be executed using Maven as
      
       mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.apdemo.DemoSimulation"
 
-A visualization window will pop-up. You will see a map of Valencia with a number of vehicles driving between randomly generated points.
+A visualization window will pop-up. You will see a map of Prague with a number of vehicles driving between randomly generated points.
 
-![Agentpolis visualizatin](https://raw.githubusercontent.com/aicenter/agentpolis-demo/master/agentpolis.png)  
+![Agentpolis visualization](https://raw.githubusercontent.com/aicenter/agentpolis-demo/master/agentpolis.png)  
 
 ### Controlling visualization
 When the visualization window appears, you can control the visualization and the progress of simulation as follows:
