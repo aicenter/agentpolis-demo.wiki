@@ -1,5 +1,5 @@
 #  Prerequisites
-The source code in this repository is written in combination of Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/), [npm](https://www.npmjs.com/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
+The source code in this repository is written in combination of Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
 On Ubuntu 16.04, those can be installed, e.g., through the package manager as  follows:
 
     sudo apt-get install default-jdk python maven python-pip python-virtualenv npm
@@ -32,18 +32,15 @@ To activate the newly created virtual environment, run:
 
 ### Installing requirements 
 
-install all the dependencies required using pip and npm: 
+On most Windows computeres NumPy package cannot be installed via pip. Instead, download its wheel packages for your python version and 32/64 bit Windows into your current directory. For example, for python 3.7 runned on Windows 64bit, select numpy‑1.16.0rc1+mkl‑cp37‑cp37m‑win_amd64.whl. You can download wheel here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy 
+After downloading install it via pip from the folder where the wheel is: 
+    
+    pip install (file name of wheel)
+
+Then install the rest of the dependencies required using pip: 
 
     pip install -r requirements.txt 
 
-    pip install tqdm gpx_lite numpy shapely scipy overpass
-
-    npm install fconfig
-
-On most Windows computeres NumPy and SciPy packages cannot be installed via pip. Instead, download their wheel packages for your python version and 32/64 bit Windows into your current directory. For example, for python 3.7 runned on Windows 64bit, select numpy‑1.16.0rc1+mkl‑cp37‑cp37m‑win_amd64.whl. You can download wheels here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy 
-After downloading install them via pip: 
-    
-    pip install (file name of wheels)
 
 ### Processing OSM data
 
