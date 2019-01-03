@@ -1,5 +1,5 @@
 #  Prerequisites
-The source code in this repository is written in combination of Python (>2.7) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
+The source code in this repository is written in combination of Python (>3.6) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/)  (optional). 
 On Ubuntu 16.04, those can be installed, e.g., through the package manager as  follows:
 
     sudo apt-get install default-jdk python maven python-pip python-virtualenv
