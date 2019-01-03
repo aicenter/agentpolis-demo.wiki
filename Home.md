@@ -66,7 +66,7 @@ A single simulation run can be executed using Maven as
 
 A visualization window will pop-up. You will see a map of Prague with a number of vehicles driving between randomly generated points.
 
-![Agentpolis visualization](https://raw.githubusercontent.com/aicenter/agentpolis-demo/master/agentpolis.png)  
+![Agentpolis visualization](https://raw.githubusercontent.com/aicenter/agentpolis-demo/master/screenshot.jpg)  
 
 ### Controlling visualization
 When the visualization window appears, you can control the visualization and the progress of simulation as follows:
