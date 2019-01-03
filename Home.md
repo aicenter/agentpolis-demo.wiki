@@ -32,7 +32,13 @@ To activate the newly created virtual environment, run:
 
 ### Installing requirements 
 
-On most Windows computeres NumPy package cannot be installed via pip. Instead, download its wheel packages for your python version and 32/64 bit Windows into your current directory. For example, for python 3.7 runned on Windows 64bit, select numpy‑1.16.0rc1+mkl‑cp37‑cp37m‑win_amd64.whl. You can download wheel here: https://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy 
+On most Windows computeres some core python packages cannot be installed via pip. Instead, download their wheel packages and instal them manually. You can download the wheels here: https://www.lfd.uci.edu/~gohlke/pythonlibs/.
+Of course you need to select the correct version - for example for numpy, python 3.7 runned on Windows 64bit download numpy‑1.16.0rc1+mkl‑cp37‑cp37m‑win_amd64.whl. 
+Manual requiremnent list
+* numpy
+* shapely
+
+
 After downloading install it via pip from the folder where the wheel is: 
     
     pip install (file name of wheel)
