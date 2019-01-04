@@ -50,7 +50,7 @@ Then install the rest of the dependencies required using pip:
 
 ### Processing OSM data
 
-Next, we will need to download OSM map and obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to download the map and to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will generate geoJSON input files in `data` directory:
+Next, we will need to download map from OSM database and obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to get the map and to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will download the OSM map and generate geoJSON input files in `data` directory:
 
       python process_map.py data
 
@@ -78,3 +78,4 @@ When the visualization window appears, you can control the visualization and the
 * Slow-down simulation: Press "-"
 * Simulate in real-time: Press "*"
 * Simulate as fast as possible: Press Ctrl+"*"
+* Manage visual layers: Open the "Show layers management" bar and select the layers to show/hide and change their order
