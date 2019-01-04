@@ -50,7 +50,7 @@ Then install the rest of the dependencies required using pip:
 
 ### Processing OSM data
 
-Next, we will need to process the OSM data to obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will generate geoJSON input files in `data` directory:
+Next, we will need to download OSM map and obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed download the map and to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will generate geoJSON input files in `data` directory:
 
       python process_map.py data
 
