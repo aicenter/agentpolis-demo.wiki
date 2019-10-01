@@ -62,11 +62,15 @@ Next, we will need to download map from OSM database and obtain a collection of 
 
 Finally, we prepared a simple urban traffic scenario that will be executed in the given road network. The scenario is implemented in Java and can be compiled through Maven:
 
-      mvn clean compile -U
+      mvn compile
 
 A single simulation run can be executed using Maven as 
      
-      mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.apdemo.DemoSimulation"
+    mvn exec:java -Dexec.mainClass="cz.cvut.fel.aic.apdemo.DemoSimulation"
+
+or in PowerShell
+
+    mvn exec:java '-Dexec.mainClass="cz.cvut.fel.aic.apdemo.DemoSimulation"'
 
 A visualization window will pop-up. You will see a map of Prague with a number of vehicles driving between randomly generated points.
 
