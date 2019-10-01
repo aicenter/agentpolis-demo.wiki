@@ -1,5 +1,5 @@
 #  Prerequisites
-The source code in this repository is written in combination of Python (>3.6) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/) (optional). 
+The source code in this repository is written in a combination of Python (>3.6) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/) (optional). 
 <!-- On Ubuntu 16.04, those can be installed, e.g., through the package manager as  follows:
 
     sudo apt-get install default-jdk python maven python-pip python-virtualenv
@@ -8,26 +8,30 @@ Note: On Ubuntu 14.04, Java 8 is not in standard software repository and must be
 
 #  Getting started
 
-### Downloading source code
+## Downloading source code
 
 Clone the contents of this repository to your local machine: 
 
     git clone https://github.com/aicenter/agentpolis-demo.git
 
-The source code will be in directory called `agentpolis-demo`. The subsequent commands must be executed in this directory. We will change the working directory:
+The source code will be in a directory called `agentpolis-demo`. The subsequent commands must be executed in this directory. We will change the working directory:
 
     cd agentpolis-demo
 
-### Preparing python virtual environment(optional)
+## Preparing a python virtual environment (optional)
 
-Virtualenv is a tool that allows to create Python environments that are isolated from the rest of the system. 
-We will need to install several third party libraries, it is a good idea to do it in an isolated environment to avoid possible incompatibilities with the packages already installed in the system. To create a new virtual environment, whose configuration will be stored in ademo_virtenv directory, run:   
+Virtualenv is a tool that allows creating Python environments that are isolated from the rest of the system. 
+We will need to install several third-party libraries, it is a good idea to do it in an isolated environment to avoid possible incompatibilities with the packages already installed in the system. To create a new virtual environment, whose configuration will be stored in ademo_virtenv directory, run:   
 
-    virtualenv -p python2.7 ademo_virtenv 
+    virtualenv apdemo_virtenv 
 
-To activate the newly created virtual environment, run: 
+To activate the newly created virtual environment, run (Linux): 
 
-    source ademo_virtenv/bin/activate
+    source apdemo_virtenv/bin/activate
+
+or for windows:
+
+    .\apdemo_virtenv\Scripts\activate
 
 
 ### Installing requirements 
