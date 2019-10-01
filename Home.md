@@ -84,6 +84,7 @@ When the visualization window appears, you can control the visualization and the
 * Pause/unpause simulation: Press SPACE
 * Speed-up simulation: Press "+"
 * Slow-down simulation: Press "-"
+* Simulate in max-speed: Press "Ctrl+*"
 * Simulate in real-time: Press "*"
 * Simulate as fast as possible: Press Ctrl+"*"
 * Manage visual layers: Open the "Show layers management" bar and select the layers to show/hide and change their order
