@@ -51,7 +51,7 @@ Then install the rest of the dependencies required using pip:
 
     pip install -r requirements.txt 
 
-In case of failure of previous step, you might need to install libspatialindex library, which is essential for rtree library:
+In case of failure of the previous step, you might need to install libspatialindex library, which is essential for rtree library:
 
     sudo apt-get install -y libspatialindex-dev 
 
