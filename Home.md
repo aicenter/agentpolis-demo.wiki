@@ -1,3 +1,4 @@
+
 #  Prerequisites
 The source code in this repository is written in a combination of Python (>3.6) and Java (> 8). We will work with [pip](https://pypi.python.org/pypi/pip), [maven](https://maven.apache.org/) and [virtualenv](https://virtualenv.pypa.io/en/stable/) (optional). 
 <!-- On Ubuntu 16.04, those can be installed, e.g., through the package manager as  follows:
@@ -14,6 +15,13 @@ Clone the contents of this repository to your local machine:
 
     git clone https://github.com/aicenter/agentpolis-demo.git
 
+Clone agentpolis project.
+
+	git clone https://github.com/aicenter/agentpolis.git
+
+Clone roadmaptools.
+
+	git clone https://github.com/aicenter/roadmap-processing.git
 The source code will be in a directory called `agentpolis-demo`. The subsequent commands must be executed in this directory. We will change the working directory:
 
     cd agentpolis-demo
@@ -47,16 +55,25 @@ After downloading install it via pip from the folder where the wheel is:
     
     pip install (file name of wheel)
 
-Then install the rest of the dependencies required using pip: 
 
-    pip install -r requirements.txt 
 
-In case of failure of the previous step, you might need to install libspatialindex library, which is essential for rtree library:
+Next we will need to install roadmaptools and agentpolis python packages. Go to the directory where your cloned projects are.
+
+ 1. install **roadmaptools** python package:
+
+		pip install roadmap-processing/
+2. go to agentpolis directory and install **agentpolis** python package:
+ 
+		cd  agentpolis	
+	install the package (it is named python) :
+		
+		pip install python/
+	
+In case of failure of the roadmaptools installation, you might need to install libspatialindex library, which is essential for rtree library:
 
     sudo apt-get install -y libspatialindex-dev 
-
-
-### Processing OSM data
+    
+### Prepare map
 
 Next, we will need to download map from OSM database and obtain a collection of geoJSON files that are used to specify the structure of road network in Agentpolis. The steps needed to get the map and to obtain the geoJSON input files for Agentpolis from OSM data file are implemented in in `process_map.py` script. The following command will download the OSM map and generate geoJSON input files in `data` directory:
 
