@@ -64,10 +64,8 @@ Next we will need to install roadmaptools and agentpolis python packages. Go to 
 		pip install roadmap-processing/
 2. go to agentpolis directory and install **agentpolis** python package:
  
-		cd  agentpolis	
-	install the package (it is named python) :
-		
-		pip install python/
+		cd  agentpolis/python
+		pip install .
 	
 In case of failure of the roadmaptools installation, you might need to install libspatialindex library, which is essential for rtree library:
 
